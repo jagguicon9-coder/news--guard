@@ -1,0 +1,17 @@
+pandas
+numpy
+scipy
+scikit-learn
+joblib
+
+[app]
+streamlit
+
+[dev]
+pytest
+
+[transformer]
+torch
+transformers>=4.41
+datasets
+accelerate

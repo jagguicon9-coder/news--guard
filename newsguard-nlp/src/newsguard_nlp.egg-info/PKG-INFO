@@ -1,0 +1,19 @@
+Metadata-Version: 2.4
+Name: newsguard-nlp
+Version: 0.1.0
+Summary: Fake-news detection with stylometry, TF-IDF and transformers, with leakage and robustness tests
+Requires-Python: >=3.10
+Requires-Dist: pandas
+Requires-Dist: numpy
+Requires-Dist: scipy
+Requires-Dist: scikit-learn
+Requires-Dist: joblib
+Provides-Extra: transformer
+Requires-Dist: torch; extra == "transformer"
+Requires-Dist: transformers>=4.41; extra == "transformer"
+Requires-Dist: datasets; extra == "transformer"
+Requires-Dist: accelerate; extra == "transformer"
+Provides-Extra: app
+Requires-Dist: streamlit; extra == "app"
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"

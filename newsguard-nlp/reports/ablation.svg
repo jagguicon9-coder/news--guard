@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="360" viewBox="0 0 560 360" style="font-family:system-ui,Segoe UI,sans-serif;background:#fff">
+<text x="280.0" y="28" text-anchor="middle" font-size="16" font-weight="600">Ablation: Scrubbing x Stylometry (ROC-AUC)</text>
+<line x1="60" y1="290" x2="530" y2="290" stroke="#8b949e"/>
+<rect x="86.4" y="90.7" width="64.6" height="199.3" rx="4" fill="#bf8700"/>
+<text x="118.8" y="84.7" text-anchor="middle" font-size="12" font-weight="600">0.830</text>
+<text x="118.8" y="310" text-anchor="middle" font-size="11" fill="#24292f">scrub=N, style=N</text>
+<rect x="203.9" y="87.6" width="64.6" height="202.4" rx="4" fill="#bf8700"/>
+<text x="236.2" y="81.6" text-anchor="middle" font-size="12" font-weight="600">0.843</text>
+<text x="236.2" y="310" text-anchor="middle" font-size="11" fill="#24292f">scrub=N, style=Y</text>
+<rect x="321.4" y="113.4" width="64.6" height="176.6" rx="4" fill="#1f6feb"/>
+<text x="353.8" y="107.4" text-anchor="middle" font-size="12" font-weight="600">0.736</text>
+<text x="353.8" y="310" text-anchor="middle" font-size="11" fill="#24292f">scrub=Y, style=N</text>
+<rect x="438.9" y="115.9" width="64.6" height="174.1" rx="4" fill="#1f6feb"/>
+<text x="471.2" y="109.9" text-anchor="middle" font-size="12" font-weight="600">0.725</text>
+<text x="471.2" y="310" text-anchor="middle" font-size="11" fill="#24292f">scrub=Y, style=Y</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="420" viewBox="0 0 520 420" style="font-family:system-ui,Segoe UI,sans-serif;background:#fff">
+<text x="260.0" y="28" text-anchor="middle" font-size="16" font-weight="600">Calibration Reliability Diagram</text>
+<rect x="60" y="60" width="400" height="300" fill="#fafafa" stroke="#d0d7de"/>
+<line x1="60" y1="360" x2="460" y2="60" stroke="#8b949e" stroke-dasharray="5,5"/>
+<text x="260.0" y="406" text-anchor="middle" font-size="12" fill="#444">Mean Predicted P(fake)</text>
+<text x="18" y="210.0" text-anchor="middle" font-size="12" fill="#444" transform="rotate(-90 18 210.0)">Empirical Fake Fraction</text>
+<text x="60.0" y="378" text-anchor="middle" font-size="10" fill="#666">0.00</text>
+<text x="52" y="363.0" text-anchor="end" font-size="10" fill="#666">0.00</text>
+<text x="160.0" y="378" text-anchor="middle" font-size="10" fill="#666">0.25</text>
+<text x="52" y="288.0" text-anchor="end" font-size="10" fill="#666">0.25</text>
+<text x="260.0" y="378" text-anchor="middle" font-size="10" fill="#666">0.50</text>
+<text x="52" y="213.0" text-anchor="end" font-size="10" fill="#666">0.50</text>
+<text x="360.0" y="378" text-anchor="middle" font-size="10" fill="#666">0.75</text>
+<text x="52" y="138.0" text-anchor="end" font-size="10" fill="#666">0.75</text>
+<text x="460.0" y="378" text-anchor="middle" font-size="10" fill="#666">1.00</text>
+<text x="52" y="63.0" text-anchor="end" font-size="10" fill="#666">1.00</text>
+<circle cx="86.7" cy="247.5" r="5" fill="#1f6feb"><title>n=24</title></circle>
+<circle cx="117.0" cy="331.0" r="5" fill="#1f6feb"><title>n=31</title></circle>
+<circle cx="151.2" cy="360.0" r="5" fill="#1f6feb"><title>n=6</title></circle>
+<circle cx="205.4" cy="360.0" r="5" fill="#1f6feb"><title>n=3</title></circle>
+<circle cx="254.6" cy="60.0" r="5" fill="#1f6feb"><title>n=1</title></circle>
+<circle cx="294.5" cy="60.0" r="5" fill="#1f6feb"><title>n=1</title></circle>
+<circle cx="319.7" cy="60.0" r="5" fill="#1f6feb"><title>n=4</title></circle>
+<circle cx="363.0" cy="97.5" r="5" fill="#1f6feb"><title>n=16</title></circle>
+<circle cx="396.9" cy="144.0" r="5" fill="#1f6feb"><title>n=25</title></circle>
+<circle cx="433.3" cy="172.5" r="5" fill="#1f6feb"><title>n=8</title></circle>
+<polyline fill="none" stroke="#1f6feb" stroke-width="2" points="86.7,247.5 117.0,331.0 151.2,360.0 205.4,360.0 254.6,60.0 294.5,60.0 319.7,60.0 363.0,97.5 396.9,144.0 433.3,172.5"/>
+</svg>

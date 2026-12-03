@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "newsguard-nlp"
+version = "0.1.0"
+description = "Fake-news detection with stylometry, TF-IDF and transformers, with leakage and robustness tests"
+requires-python = ">=3.10"
+dependencies = ["pandas", "numpy", "scipy", "scikit-learn", "joblib", "aiohttp"]
+
+[project.optional-dependencies]
+transformer = ["torch", "transformers>=4.41", "datasets", "accelerate"]
+app = ["streamlit"]
+dev = ["pytest"]
+
+[project.scripts]
+newsguard = "newsguard.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

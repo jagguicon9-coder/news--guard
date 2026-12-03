@@ -1,0 +1,2 @@
+[console_scripts]
+newsguard = newsguard.cli:main

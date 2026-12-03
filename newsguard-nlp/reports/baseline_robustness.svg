@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="330" viewBox="0 0 640 330" style="font-family:system-ui,Segoe UI,sans-serif;background:#fff">
+<text x="320.0" y="28" text-anchor="middle" font-size="16" font-weight="600">Perturbation Impact (Delta F1 vs Clean)</text>
+<line x1="375.0" y1="46" x2="375.0" y2="306" stroke="#8b949e"/>
+<text x="170" y="70" text-anchor="end" font-size="12" fill="#24292f">shout_title</text>
+<rect x="298.2" y="56" width="76.8" height="20" rx="3" fill="#cf222e"/>
+<text x="292.2" y="70" text-anchor="end" font-size="11" fill="#24292f">-0.021</text>
+<text x="170" y="104" text-anchor="end" font-size="12" fill="#24292f">exclaim_title</text>
+<rect x="375.0" y="90" width="1.5" height="20" rx="3" fill="#2da44e"/>
+<text x="381.0" y="104" text-anchor="start" font-size="11" fill="#24292f">+0.000</text>
+<text x="170" y="138" text-anchor="end" font-size="12" fill="#24292f">clickbait_prefix</text>
+<rect x="348.9" y="124" width="26.1" height="20" rx="3" fill="#cf222e"/>
+<text x="342.9" y="138" text-anchor="end" font-size="11" fill="#24292f">-0.007</text>
+<text x="170" y="172" text-anchor="end" font-size="12" fill="#24292f">typos</text>
+<rect x="375.0" y="158" width="1.5" height="20" rx="3" fill="#2da44e"/>
+<text x="381.0" y="172" text-anchor="start" font-size="11" fill="#24292f">+0.000</text>
+<text x="170" y="206" text-anchor="end" font-size="12" fill="#24292f">zero_width_title</text>
+<rect x="375.0" y="192" width="1.5" height="20" rx="3" fill="#2da44e"/>
+<text x="381.0" y="206" text-anchor="start" font-size="11" fill="#24292f">+0.000</text>
+<text x="170" y="240" text-anchor="end" font-size="12" fill="#24292f">strip_outlet_tags</text>
+<rect x="375.0" y="226" width="1.5" height="20" rx="3" fill="#2da44e"/>
+<text x="381.0" y="240" text-anchor="start" font-size="11" fill="#24292f">+0.000</text>
+<text x="170" y="274" text-anchor="end" font-size="12" fill="#24292f">truncate_2_sentences</text>
+<rect x="230.8" y="260" width="144.2" height="20" rx="3" fill="#cf222e"/>
+<text x="224.8" y="274" text-anchor="end" font-size="11" fill="#24292f">-0.039</text>
+</svg>

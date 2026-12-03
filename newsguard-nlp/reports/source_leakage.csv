@@ -1,0 +1,33 @@
+source,rank,ngram,coef
+civic_post,1,you insiders,1.16859905928147
+civic_post,2,statement water,0.9216694150885971
+civic_post,3,supply will,0.9216694150885971
+civic_post,4,tuesday study,0.8213180966474186
+civic_post,5,say analysts,0.6913304558239601
+civic_post,6,report study,0.6136600375533491
+civic_post,7,analysts said,0.5757124399877669
+civic_post,8,hiding shocking,0.5610533914486897
+daily_buzz,1,it shocking,0.8288609578267266
+daily_buzz,2,capacity was,0.8027635177400994
+daily_buzz,3,on solar,0.8027635177400994
+daily_buzz,4,banned doctors,0.7887613269819975
+daily_buzz,5,hiding insiders,0.7429216931670871
+daily_buzz,6,about water,0.7086245048387223
+daily_buzz,7,tuesday that,0.6880573695597634
+daily_buzz,8,rates share,0.6765835304676928
+ledger_wire,1,numtoken,0.8286792418742712
+ledger_wire,2,schedules the,0.7871263328610989
+ledger_wire,3,review exam,0.7020064287849973
+ledger_wire,4,board would,0.7020064287849973
+ledger_wire,5,schedules after,0.7020064287849973
+ledger_wire,6,statement exam,0.6636145392157918
+ledger_wire,7,schedules will,0.6636145392157918
+ledger_wire,8,report water,0.656817111314855
+truthfeed,1,you you,1.1771701039898672
+truthfeed,2,about vaccination,0.902510581054716
+truthfeed,3,hiding you,0.8545189085812149
+truthfeed,4,you shocking,0.8370712151068804
+truthfeed,5,researchers told,0.825567536537929
+truthfeed,6,banned insiders,0.7870523336966293
+truthfeed,7,behind interest,0.7727501493142217
+truthfeed,8,rates this,0.7727501493142217
